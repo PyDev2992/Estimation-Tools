@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="Icons">
+    <file>timer.png</file>
+    <file>black-plane.png</file>
+  </qresource>
+</RCC>
